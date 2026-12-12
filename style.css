@@ -111,6 +111,10 @@ a {
    MOBILE PHONE SCREEN SIZE (480px and smaller)
    ========================================================= */
 @media (max-width: 480px) {
+    .top-bar {
+        position: static; /* Unsticks the tall mobile menu so it scrolls normally instead of blocking half the screen */
+    }
+
     header {
         padding: 15px; /* Smaller padding inside the top banner */
     }
@@ -124,6 +128,7 @@ a {
         width: 100%; /* Makes each link span the full width */
         text-align: center; /* Centers the link text */
         padding: 10px; /* Slightly smaller tap area for mobile */
+        box-sizing: border-box; /* Prevents padding from causing side scroll */
     }
 
     .content {
@@ -132,6 +137,8 @@ a {
 
     .bubble {
         width: 90%; /* Makes bubbles wider so text fits nicely on phones */
-        padding: 1rem; /* Adjusts inner spacing */
+        padding: 1.5rem; /* Gives text enough breathing room inside */
+        border-radius: 25px; /* Uses a rounded rectangle instead of 9999px so corners never cut off tall text */
+        box-sizing: border-box; /* Keeps padding inside the width */
     }
 }
