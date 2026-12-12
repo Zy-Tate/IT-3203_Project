@@ -92,3 +92,46 @@ a {
     color: white; 
 
 }
+
+/* =========================================================
+   TABLET SCREEN SIZE (768px and smaller)
+   ========================================================= */
+@media (max-width: 768px) {
+    .content {
+        padding: 2rem 3rem; /* Reduces side padding from 16rem down to 3rem */
+    }
+
+    nav {
+        gap: 15px; /* Reduces the space between menu links */
+        flex-wrap: wrap; /* Allows menu links to wrap onto a second line if needed */
+    }
+}
+
+/* =========================================================
+   MOBILE PHONE SCREEN SIZE (480px and smaller)
+   ========================================================= */
+@media (max-width: 480px) {
+    header {
+        padding: 15px; /* Smaller padding inside the top banner */
+    }
+
+    nav {
+        flex-direction: column; /* Stacks the menu links vertically */
+        gap: 0; /* Removes gap since links are stacked */
+    }
+
+    nav a {
+        width: 100%; /* Makes each link span the full width */
+        text-align: center; /* Centers the link text */
+        padding: 10px; /* Slightly smaller tap area for mobile */
+    }
+
+    .content {
+        padding: 1.5rem 1rem; /* Gives text comfortable spacing near phone edges */
+    }
+
+    .bubble {
+        width: 90%; /* Makes bubbles wider so text fits nicely on phones */
+        padding: 1rem; /* Adjusts inner spacing */
+    }
+}

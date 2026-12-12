@@ -117,3 +117,32 @@
 .incorrect-card {
     border-left-color: red; /* Red side bar for incorrect */
 }
+
+/* =========================================================
+   TABLET SCREEN SIZE (768px and smaller)
+   ========================================================= */
+@media (max-width: 768px) {
+    .text-answer-input {
+        width: 100%; /* Makes fill-in text boxes fit the card width */
+        box-sizing: border-box; /* Keeps padding inside the box width */
+    }
+}
+
+/* =========================================================
+   MOBILE PHONE SCREEN SIZE (480px and smaller)
+   ========================================================= */
+@media (max-width: 480px) {
+    .quiz-header-bar {
+        flex-direction: column; /* Stacks question count and timer vertically */
+        gap: 10px; /* Adds space between them */
+        text-align: center; /* Centers the text */
+    }
+
+    .q-card {
+        padding: 15px; /* Slightly smaller inner padding for phone screens */
+    }
+
+    .submit-btn {
+        width: 100%; /* Makes the submit button full-width and easy to tap */
+    }
+}
